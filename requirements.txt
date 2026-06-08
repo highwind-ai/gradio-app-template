@@ -1,0 +1,2 @@
+# <<< YOUR CODE HERE: add any additional dependencies
+requests>=2.31.0
